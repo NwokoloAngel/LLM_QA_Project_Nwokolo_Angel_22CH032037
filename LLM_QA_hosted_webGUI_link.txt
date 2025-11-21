@@ -1,4 +1,4 @@
-NAME -
-MATRIC NUMBER - 
-LIVE URL - 
-GITHUB REPOSITORY - 
+NAME - Nwokolo Angel Chukwuazonim
+MATRIC NUMBER - 22CH032037
+LIVE URL - https://llm-qa-project-nwokolo-angel-22ch032037.onrender.com
+GITHUB REPOSITORY - https://github.com/NwokoloAngel/LLM_QA_Project_Nwokolo_Angel_22CH032037
